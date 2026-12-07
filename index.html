@@ -1,70 +1,624 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141c36">
-  <title>Wake Up Agency — Marcas que despiertan</title>
-  <meta name="description" content="Estrategia, identidad y experiencias para marcas que quieren dejar huella. Wake Up Agency: una mirada creativa desde Mérida, Yucatán.">
-  <meta property="og:title" content="Wake Up Agency — Marcas que despiertan">
-  <meta property="og:description" content="Claridad para tu marca. Ideas para llevarla más lejos.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://wake-up-agency-preview-7k4m.lacylavender.chatgpt.site/images/hero-sculpture.webp">
-  <link rel="icon" href="./images/wake-up.jpeg" type="image/jpeg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="preload" href="./images/hero-sculpture.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="./styles/site.css">
-  <script src="./scripts/site.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <header class="site-header" id="header">
-    <div class="header-inner">
-      <a class="wordmark" href="#inicio" aria-label="Wake Up Agency, inicio"><img class="original-logo" src="./images/wake-up.jpeg" alt="Wake Up Agency" width="128" height="80"></a>
-      <nav class="desktop-nav" aria-label="Navegación principal"><a href="#proyectos">Universos de marca</a><a href="#estudio">El estudio</a><a href="#servicios">Lo que hacemos</a></nav>
-      <a class="header-contact" href="#contacto">Empecemos algo <span class="small-dot" aria-hidden="true"></span></a>
-      <button class="menu-toggle" aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
-    </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil" hidden><a href="#proyectos">Universos de marca</a><a href="#estudio">El estudio</a><a href="#servicios">Lo que hacemos</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Empecemos algo</a></nav>
-  </header>
-  <main id="contenido">
-    <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
-      <div class="hero-overline"><span class="eyebrow"><span class="small-dot blue" aria-hidden="true"></span> EL DESPERTAR DE TU PRÓXIMA ETAPA</span><span class="location">MÉRIDA, MÉXICO <span aria-hidden="true">·</span> IDEAS SIN FRONTERAS</span></div>
-      <div class="hero-heading"><h1 id="hero-title">Marcas que<br><em>dejan huella.</em></h1><div class="hero-aside"><span class="asterisk" aria-hidden="true">✳</span><p>Unimos estrategia, diseño y creatividad para transformar lo que tu marca es en todo lo que puede ser.</p><a class="text-link" href="#proyectos">Explora nuestra mirada <span class="link-line" aria-hidden="true"></span></a></div></div>
-      <div class="hero-art">
-        <img class="hero-sculpture" src="./images/hero-sculpture.webp" alt="Una cinta metálica azul se transforma en una escultura en movimiento con forma de W" width="1536" height="1024" fetchpriority="high">
-        <div class="art-top"><span>ESTRATEGIA. DISEÑO. NUEVAS POSIBILIDADES.</span><span class="art-symbol" aria-hidden="true">WU</span></div>
-        <div class="art-copy"><span class="eyebrow">WAKE UP YOUR BRAND</span><p>Las buenas ideas<br>merecen <em>despertar.</em></p><a class="button button-white" href="#contacto">Hablemos de tu marca <span class="button-dot" aria-hidden="true"></span></a></div>
-        <div class="art-bottom"><span>UNA MIRADA DISTINTA LO CAMBIA TODO.</span><span class="scroll-cue" aria-hidden="true">DESLIZA <span></span></span></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#161326" />
+    <title>Wake Up Agency | Marketing, Branding y Publicidad en Mérida</title>
+    <meta
+      name="description"
+      content="Despierta el potencial de tu marca con Wake Up Agency. Estrategias de marketing, branding, publicidad y creatividad en Mérida, Yucatán."
+    />
+    <meta
+      property="og:title"
+      content="Wake Up Agency | Despierta el potencial de tu marca"
+    />
+    <meta
+      property="og:description"
+      content="Estrategia, creatividad e innovación para marcas que quieren destacar."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./images/wake-up.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="header">
+      <a href="#inicio" class="brand" aria-label="Wake Up Agency, inicio"
+        ><img class="brand-logo" src="./images/wake-up.jpeg" alt="" /><span
+          >WAKE UP<small>AGENCY</small></span
+        ></a
+      >
+      <nav id="nav" aria-label="Navegación principal">
+        <a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a
+        ><a href="#proceso">Proceso</a
+        ><a href="#colaboraciones">Colaboraciones</a
+        ><a href="#proyectos">Proyectos</a>
+      </nav>
+      <a class="header-cta" href="#contacto">Hablemos <span>↗</span></a
+      ><button
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="nav"
+        aria-label="Abrir menú"
+      >
+        <span></span><span></span>
+      </button>
+    </header>
+    <main id="contenido">
+      <section class="hero" id="inicio">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <div class="hero-content wrap">
+          <div class="eyebrow light">
+            <span class="dot"></span> AGENCIA CREATIVA · MÉRIDA, YUCATÁN
+          </div>
+          <h1>
+            Despierta el<br /><em>potencial</em> de<br />tu marca<span
+              class="period"
+              >.</span
+            >
+          </h1>
+          <div class="hero-bottom">
+            <div>
+              <p>
+                Estrategia, creatividad e innovación para marcas que quieren
+                destacar.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-light" href="#servicios"
+                  >Conoce nuestros servicios <span>↗</span></a
+                ><a class="text-link light-link" href="#contacto"
+                  >Hablemos de tu marca <span>↗</span></a
+                >
+              </div>
+            </div>
+            <div class="hero-note">
+              <span>01 / 08</span><span>IDEAS QUE<br />DESPIERTAN MARCAS</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-foot wrap">
+          <span
+            >ESTRATEGIA &nbsp; / &nbsp; CREATIVIDAD &nbsp; / &nbsp;
+            IDENTIDAD</span
+          ><a href="#nosotros">DESLIZA PARA DESCUBRIR <span>↓</span></a>
+        </div>
+      </section>
+      <section class="about section wrap" id="nosotros">
+        <div class="section-top">
+          <p class="eyebrow"><span class="dot"></span> 01 / SOBRE NOSOTROS</p>
+          <p class="side-label">
+            ESTRATEGIA CON INTENCIÓN<br />CREATIVIDAD CON ALMA
+          </p>
+        </div>
+        <div class="about-grid">
+          <div>
+            <h2>
+              Las buenas ideas<br /><span>despiertan</span> algo<br />más
+              grande<span class="period">.</span>
+            </h2>
+            <div class="about-art" aria-hidden="true">
+              <div class="art-circle"></div>
+              <span>IDEAS<span>↗</span></span
+              ><small>UNA NUEVA FORMA<br />DE VER TU MARCA ↗</small>
+            </div>
+          </div>
+          <div class="about-copy">
+            <p class="overline">HOLA, SOMOS WAKE UP AGENCY</p>
+            <h3>No solo creamos estrategias, despertamos posibilidades.</h3>
+            <p>
+              Somos una agencia de mercadotecnia y publicidad apasionada por
+              transformar ideas en marcas con identidad, propósito y
+              personalidad.
+            </p>
+            <p>
+              Combinamos investigación, pensamiento estratégico y creatividad
+              para desarrollar soluciones que conecten con las personas. Más que
+              ofrecer servicios, buscamos ser aliados en cada etapa de tu
+              crecimiento.
+            </p>
+            <a class="arrow-link" href="#contacto"
+              >CONOCE NUESTRA FORMA DE TRABAJAR <span>↗</span></a
+            >
+          </div>
+        </div>
+        <div class="purpose-grid">
+          <article>
+            <span>01 / MISIÓN</span>
+            <p>
+              Despertar el potencial de las marcas con análisis, creatividad e
+              innovación.
+            </p>
+          </article>
+          <article>
+            <span>02 / VISIÓN</span>
+            <p>
+              Transformar y hacer evolucionar marcas para generar conexiones
+              auténticas.
+            </p>
+          </article>
+          <article>
+            <span>03 / LO QUE NOS MUEVE</span>
+            <p>
+              Estrategia, creatividad, colaboración, autenticidad, adaptabilidad
+              y responsabilidad.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="services section" id="servicios">
+        <div class="wrap">
+          <div class="section-top">
+            <p class="eyebrow"><span class="dot"></span> 02 / LO QUE HACEMOS</p>
+            <p class="side-label">
+              SOLUCIONES CREATIVAS<br />PARA MARCAS QUE QUIEREN CRECER
+            </p>
+          </div>
+          <div class="section-heading">
+            <h2>Tu marca tiene<br />mucho que <span>decir.</span></h2>
+            <p>
+              Nosotros te ayudamos a encontrar la manera de hacerlo. Estrategia
+              y creatividad trabajando juntas, desde la primera idea.
+            </p>
+          </div>
+          <div class="service-list">
+            <article class="service-row">
+              <span class="service-number">01 /</span>
+              <h3>Branding e identidad de marca</h3>
+              <div>
+                <p>
+                  Construimos marcas con personalidad, propósito e identidad
+                  propia.
+                </p>
+                <small
+                  >Identidad visual · Concepto de marca · Posicionamiento</small
+                >
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-row">
+              <span class="service-number">02 /</span>
+              <h3>Estrategia de marketing</h3>
+              <div>
+                <p>
+                  Analizamos el mercado y diseñamos estrategias que contribuyen
+                  al crecimiento de tu negocio.
+                </p>
+                <small>Investigación · Audiencias · Planeación</small>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-row">
+              <span class="service-number">03 /</span>
+              <h3>Publicidad y campañas creativas</h3>
+              <div>
+                <p>
+                  Transformamos ideas en propuestas que captan la atención y
+                  generan experiencias memorables.
+                </p>
+                <small>Conceptos · Campañas · Activaciones</small>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-row">
+              <span class="service-number">04 /</span>
+              <h3>Diseño y presencia digital</h3>
+              <div>
+                <p>
+                  Fortalecemos la presencia de los negocios con soluciones
+                  visuales y comunicación estratégica.
+                </p>
+                <small>Contenido digital · Comunicación visual</small>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-row">
+              <span class="service-number">05 /</span>
+              <h3>Consultoría y evolución de marca</h3>
+              <div>
+                <p>
+                  Acompañamos a las marcas que quieren renovarse y descubrir
+                  nuevas oportunidades.
+                </p>
+                <small>Diagnóstico · Asesoría · Renovación</small>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="difference section" id="diferencia">
+        <div class="wrap difference-grid">
+          <div>
+            <p class="eyebrow light">
+              <span class="dot"></span> 03 / NUESTRA DIFERENCIA
+            </p>
+            <h2>
+              Tu marca merece<br />algo <em>más</em> que<br />publicidad<span
+                class="period"
+                >.</span
+              >
+            </h2>
+            <p class="difference-intro">
+              Merece una estrategia que la haga destacar. Porque cada negocio
+              tiene una historia, necesidades y oportunidades diferentes.
+            </p>
+            <a class="button button-outline" href="#contacto"
+              >Creemos algo juntos <span>↗</span></a
+            >
+          </div>
+          <div class="difference-list">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>Pensamos estratégicamente</h3>
+                <p>
+                  Investigamos para comprender las necesidades reales de cada
+                  negocio.
+                </p>
+              </div>
+              <span>↗</span>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>Creamos con propósito</h3>
+                <p>
+                  Desarrollamos ideas que comunican, conectan y generan valor.
+                </p>
+              </div>
+              <span>↗</span>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>Trabajamos contigo</h3>
+                <p>
+                  Nos involucramos como aliados estratégicos en cada proyecto.
+                </p>
+              </div>
+              <span>↗</span>
+            </article>
+            <article>
+              <span>04</span>
+              <div>
+                <h3>Conectamos y evolucionamos</h3>
+                <p>
+                  Creamos conexiones auténticas con estrategias que se adaptan
+                  al cambio.
+                </p>
+              </div>
+              <span>↗</span>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="process section wrap" id="proceso">
+        <div class="section-top">
+          <p class="eyebrow"><span class="dot"></span> 04 / NUESTRO PROCESO</p>
+          <p class="side-label">DE LA IDEA<br />A LA ACCIÓN</p>
+        </div>
+        <div class="section-heading">
+          <h2>De una idea a una<br />marca que <span>destaca.</span></h2>
+          <p>
+            Todo gran proyecto comienza escuchando. Así despertamos el potencial
+            de tu negocio.
+          </p>
+        </div>
+        <div class="steps">
+          <article>
+            <span class="step-num">01<sup>↗</sup></span>
+            <div class="step-line"><i></i></div>
+            <h3>Descubrimos</h3>
+            <p>
+              Conocemos tu marca, investigamos el mercado y detectamos
+              oportunidades.
+            </p>
+          </article>
+          <article>
+            <span class="step-num">02<sup>↗</sup></span>
+            <div class="step-line"><i></i></div>
+            <h3>Planeamos</h3>
+            <p>
+              Definimos objetivos y desarrollamos estrategias adaptadas a tu
+              negocio.
+            </p>
+          </article>
+          <article>
+            <span class="step-num">03<sup>↗</sup></span>
+            <div class="step-line"><i></i></div>
+            <h3>Creamos</h3>
+            <p>
+              Transformamos estrategias en conceptos creativos y propuestas
+              visuales.
+            </p>
+          </article>
+          <article>
+            <span class="step-num">04<sup>↗</sup></span>
+            <div class="step-line"><i></i></div>
+            <h3>Activamos</h3>
+            <p>
+              Llevamos las ideas a la acción mediante campañas, lanzamientos y
+              experiencias.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="brands section" id="colaboraciones">
+        <div class="wrap">
+          <div class="section-top">
+            <p class="eyebrow"><span class="dot"></span> 05 / COLABORACIONES</p>
+            <p class="side-label">BUENAS IDEAS<br />MEJORES EN COMPAÑÍA</p>
+          </div>
+          <div class="section-heading">
+            <h2>Cada marca tiene<br />una historia <span>que contar.</span></h2>
+            <p>
+              Nos entusiasma colaborar con negocios que buscan fortalecer su
+              identidad y conectar con las personas.
+            </p>
+          </div>
+          <div class="brand-cards">
+            <article class="brand-card">
+              <div class="brand-image">
+                <img
+                  src="./images/esencia.jpeg"
+                  alt="Logotipo de Esencia"
+                  loading="lazy"
+                />
+              </div>
+              <div class="brand-info">
+                <span>Belleza y cuidado personal</span>
+                <h3>Esencia</h3>
+                <p>
+                  Autenticidad, personalidad y estilo a través de sus
+                  fragancias.
+                </p>
+              </div>
+            </article>
+            <article class="brand-card">
+              <div class="brand-image brand-placeholder">
+                <span>Sugar Bomb!</span>
+              </div>
+              <div class="brand-info">
+                <span>Repostería y productos dulces</span>
+                <h3>Sugar Bomb!</h3>
+                <p>
+                  Creatividad, sabor y experiencias para los amantes de lo
+                  dulce.
+                </p>
+              </div>
+            </article>
+            <article class="brand-card">
+              <div class="brand-image">
+                <img
+                  src="./images/cacique.jpeg"
+                  alt="Logotipo de Cacique Obrera"
+                  loading="lazy"
+                />
+              </div>
+              <div class="brand-info">
+                <span>Gastronomía</span>
+                <h3>Cacique Obrera</h3>
+                <p>
+                  Una propuesta gastronómica que busca conectar con sus
+                  consumidores.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="projects section wrap" id="proyectos">
+        <div class="section-top">
+          <p class="eyebrow">
+            <span class="dot"></span> 06 / NUESTROS PROYECTOS
+          </p>
+          <p class="side-label">
+            PENSADO CON ESTRATEGIA<br />HECHO CON CREATIVIDAD
+          </p>
+        </div>
+        <div class="project-grid">
+          <div>
+            <h2>Ideas que<br /><span>cobran vida.</span></h2>
+            <p>
+              La creatividad comienza con una idea, pero se transforma con
+              estrategia. Cada proyecto es una oportunidad para crear algo
+              diferente.
+            </p>
+            <a class="arrow-link" href="#contacto"
+              >HABLEMOS DE TU PROYECTO <span>↗</span></a
+            >
+          </div>
+          <div class="project-art">
+            <div class="project-art-circle"></div>
+            <span>BUENAS<br /><em>IDEAS.</em></span
+            ><small
+              >ESTRATEGIA + CREATIVIDAD<br />WAKE UP AGENCY / MÉRIDA</small
+            >
+          </div>
+        </div>
+        <div class="project-tags">
+          <span>BRANDING E IDENTIDAD</span><span>CAMPAÑAS CREATIVAS</span
+          ><span>ESTRATEGIA DE MARKETING</span><span>COMUNICACIÓN DIGITAL</span>
+        </div>
+      </section>
+      <section class="contact section" id="contacto">
+        <div class="wrap">
+          <div class="section-top">
+            <p class="eyebrow light"><span class="dot"></span> 07 / HABLEMOS</p>
+            <p class="side-label">EL SIGUIENTE PASO<br />COMIENZA AQUÍ ↗</p>
+          </div>
+          <div class="contact-grid">
+            <div>
+              <h2>
+                ¿Listo para<br /><em>despertar</em><br />tu marca<span
+                  class="period"
+                  >?</span
+                >
+              </h2>
+              <p>
+                Las grandes ideas comienzan con una conversación. Cuéntanos qué
+                tienes en mente y empecemos a crear algo extraordinario.
+              </p>
+              <div class="contact-location">
+                <span>ENCUÉNTRANOS EN</span
+                ><strong>Mérida, Yucatán, México</strong>
+              </div>
+            </div>
+            <form id="contact-form">
+              <div class="form-heading">
+                <span>CUÉNTANOS SOBRE TU IDEA</span><span>↗</span>
+              </div>
+              <div class="form-row">
+                <label
+                  >Nombre completo *<input
+                    name="nombre"
+                    required
+                    autocomplete="name"
+                    placeholder="Tu nombre" /></label
+                ><label
+                  >Nombre del negocio<input
+                    name="negocio"
+                    placeholder="Tu marca o negocio"
+                /></label>
+              </div>
+              <div class="form-row">
+                <label
+                  >Correo electrónico *<input
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                    placeholder="hola@ejemplo.com" /></label
+                ><label
+                  >Teléfono<input
+                    name="telefono"
+                    type="tel"
+                    autocomplete="tel"
+                    placeholder="Tu teléfono"
+                /></label>
+              </div>
+              <label
+                >Servicio de interés<select name="servicio">
+                  <option value="">Selecciona una opción</option>
+                  <option>Branding e identidad</option>
+                  <option>Estrategia de marketing</option>
+                  <option>Publicidad y campañas</option>
+                  <option>Diseño y presencia digital</option>
+                  <option>Consultoría de marca</option>
+                  <option>Otro</option>
+                </select></label
+              ><label
+                >Cuéntanos tu idea *<textarea
+                  name="mensaje"
+                  required
+                  rows="3"
+                  placeholder="Nos encantaría conocer tu proyecto..."
+                ></textarea></label
+              ><label class="consent"
+                ><input type="checkbox" required />
+                <span
+                  >Acepto que mis datos se utilicen para responder a mi
+                  consulta.</span
+                ></label
+              ><button class="button button-light" type="submit">
+                Enviar mensaje <span>↗</span>
+              </button>
+              <p
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              >
+                El formulario aún no está conectado a un servicio de recepción.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-main">
+          <div>
+            <a href="#inicio" class="brand footer-brand"
+              ><img class="brand-logo" src="./images/wake-up.jpeg" alt="" /><span
+                >WAKE UP<small>AGENCY</small></span
+              ></a
+            >
+            <p>Despierta el potencial de tu marca.</p>
+          </div>
+          <div>
+            <span>EXPLORA</span><a href="#nosotros">Nosotros</a
+            ><a href="#servicios">Servicios</a
+            ><a href="#proceso">Nuestro proceso</a>
+          </div>
+          <div>
+            <span>DESCUBRE</span><a href="#colaboraciones">Colaboraciones</a
+            ><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a>
+          </div>
+          <div>
+            <span>DESDE MÉRIDA</span>
+            <p>Mérida, Yucatán, México</p>
+            <a href="#contacto">Hablemos de tu marca ↗</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 WAKE UP AGENCY. TODOS LOS DERECHOS RESERVADOS.</span
+          ><a href="#inicio">VOLVER ARRIBA ↑</a>
+        </div>
       </div>
-      <div class="hero-caption"><p>Una agencia creativa.<br>Una intención muy clara.</p><p>Hacer que las marcas se entiendan,<br>se sientan y se recuerden.</p><span>DESDE YUCATÁN, CON VISIÓN ABIERTA.</span></div>
-    </section>
-    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Ideas con intención</span><i>✳</i><span>Marcas con carácter</span><i>✳</i><span>Diseño que conecta</span><i>✳</i><span>Ideas con intención</span><i>✳</i><span>Marcas con carácter</span><i>✳</i><span>Diseño que conecta</span><i>✳</i></div></div>
-    <section class="work section-shell section-space" id="proyectos" aria-labelledby="work-title">
-      <div class="section-intro reveal"><div><span class="eyebrow">NUESTRA MIRADA CREATIVA</span><h2 id="work-title">La idea se convierte<br>en <em>un universo.</em></h2></div><div class="intro-aside"><p>Exploramos las posibilidades de cada marca para construir identidades que se sienten propias, de principio a fin.</p><span class="micro-label">EXPLORACIONES DE IDENTIDAD Y DIRECCIÓN DE ARTE</span></div></div>
-      <div class="project-grid">
-        <article class="project reveal"><button class="project-open" type="button" data-project="esencia" aria-label="Explorar la dirección creativa de Esencia"><div class="project-image"><img src="./images/esencia-direction.webp" alt="Dirección de arte para Esencia: perfume y empaque sobre una composición verde oliva" width="1536" height="1024" loading="lazy"><span class="project-pill">PERFUMERÍA & BIENESTAR</span><span class="project-action">Explorar el universo <span aria-hidden="true">+</span></span></div><div class="project-meta"><div><h3>Esencia</h3><p>La belleza de lo que permanece.</p></div><span>IDENTIDAD · DIRECCIÓN DE ARTE</span></div></button></article>
-        <article class="project project-offset reveal"><button class="project-open" type="button" data-project="sugar" aria-label="Explorar la dirección creativa de Sugar Bomb"><div class="project-image"><img src="./images/sugar-bomb-direction.webp" alt="Dirección de arte para Sugar Bomb: pastel de cereza y empaque rosa con tipografía roja" width="1536" height="1024" loading="lazy"><span class="project-pill">PASTELERÍA & LIFESTYLE</span><span class="project-action">Explorar el universo <span aria-hidden="true">+</span></span></div><div class="project-meta"><div><h3>Sugar Bomb!</h3><p>Una identidad imposible de ignorar.</p></div><span>CONCEPTO · EXPERIENCIA DE MARCA</span></div></button></article>
-      </div>
-      <div class="work-note reveal"><span class="note-star" aria-hidden="true">✳</span><p>Cada negocio tiene algo que nadie más tiene.<br><strong>Nuestro trabajo es encontrarlo y hacerlo visible.</strong></p><a class="text-link" href="#contacto">Descubramos el tuyo <span class="link-line" aria-hidden="true"></span></a></div>
-    </section>
-    <section class="studio" id="estudio" aria-labelledby="studio-title"><div class="section-shell studio-grid"><div class="studio-side reveal"><span class="eyebrow">EL ESTUDIO</span><div class="studio-art" aria-hidden="true"><span>W</span><i>✳</i><small>ESTRATEGIA CON SENSIBILIDAD.<br>CREATIVIDAD CON DIRECCIÓN.</small></div></div><div class="studio-copy reveal"><h2 id="studio-title">Pensamos profundo.<br>Creamos <em>diferente.</em></h2><p class="studio-lead">Somos Wake Up Agency. Un estudio de estrategia y creatividad para marcas que están listas para dar su siguiente paso.</p><p>Creemos en las preguntas que abren caminos, en los detalles que construyen confianza y en las ideas que tienen algo que decir. Por eso, antes de diseñar, escuchamos. Antes de comunicar, entendemos.</p><p>Desde Mérida, Yucatán, conectamos pensamiento estratégico y sensibilidad visual para construir marcas con una voz propia y una presencia coherente.</p><div class="studio-values"><div><strong>Claridad</strong><span>Una dirección compartida.</span></div><div><strong>Carácter</strong><span>Una identidad que se reconoce.</span></div><div><strong>Coherencia</strong><span>Cada detalle cuenta la misma historia.</span></div></div></div></div></section>
-    <section class="services section-shell section-space" id="servicios" aria-labelledby="services-title"><div class="section-intro reveal"><div><span class="eyebrow">LO QUE HACEMOS</span><h2 id="services-title">Todo conectado.<br><em>Nada al azar.</em></h2></div><p class="intro-aside">Desde la primera pregunta hasta la última aplicación. Una visión integral para construir y hacer evolucionar tu marca.</p></div><div class="service-list reveal">
-      <details class="service" open><summary><span class="service-kicker">EL PUNTO DE PARTIDA</span><h3>Estrategia de marca</h3><span class="toggle-icon" aria-hidden="true"></span></summary><div class="service-body"><p>Encontramos el lugar que tu marca puede ocupar en la vida de las personas. Convertimos investigación, contexto y objetivos en una dirección clara para tomar mejores decisiones.</p><ul class="tags"><li>Diagnóstico de marca</li><li>Posicionamiento</li><li>Propuesta de valor</li><li>Personalidad y voz</li></ul></div></details>
-      <details class="service"><summary><span class="service-kicker">UNA IDENTIDAD PROPIA</span><h3>Branding & diseño</h3><span class="toggle-icon" aria-hidden="true"></span></summary><div class="service-body"><p>Diseñamos sistemas de identidad que expresan lo que hace única a tu marca. Del nombre y el logotipo al empaque y las aplicaciones, cada pieza forma parte de una misma historia.</p><ul class="tags"><li>Naming</li><li>Identidad visual</li><li>Packaging</li><li>Guía de marca</li></ul></div></details>
-      <details class="service"><summary><span class="service-kicker">IDEAS QUE SE MUEVEN</span><h3>Campañas & contenido</h3><span class="toggle-icon" aria-hidden="true"></span></summary><div class="service-body"><p>Desarrollamos conceptos que conectan con una audiencia concreta. Le damos forma a tu mensaje con dirección de arte, narrativa y contenido pensado para cada canal.</p><ul class="tags"><li>Concepto creativo</li><li>Dirección de arte</li><li>Contenido social</li><li>Campañas de lanzamiento</li></ul></div></details>
-      <details class="service"><summary><span class="service-kicker">TU MARCA EN CADA PANTALLA</span><h3>Experiencias digitales</h3><span class="toggle-icon" aria-hidden="true"></span></summary><div class="service-body"><p>Creamos espacios digitales que equilibran personalidad y facilidad de uso. Diseñamos recorridos claros para que las personas entiendan tu propuesta y encuentren su siguiente paso.</p><ul class="tags"><li>Diseño web</li><li>Landing pages</li><li>Experiencia de usuario</li><li>Diseño de interfaces</li></ul></div></details>
-    </div></section>
-    <section class="manifesto" aria-label="Nuestra filosofía"><div class="section-shell"><span class="eyebrow reveal">UNA CONVICCIÓN QUE LO CONECTA TODO</span><p class="reveal">El buen diseño atrae.<br>Una buena historia conecta.<br><em>Una marca con sentido, permanece.</em></p><div class="manifesto-bottom"><span>ESA ES LA DIFERENCIA WAKE UP.</span><span aria-hidden="true">✳</span></div></div></section>
-    <section class="process section-shell section-space" id="proceso" aria-labelledby="process-title"><div class="section-intro reveal"><div><span class="eyebrow">CÓMO TRABAJAMOS</span><h2 id="process-title">Cerca de ti.<br><em>De principio a fin.</em></h2></div><p class="intro-aside">Un proceso claro, conversaciones abiertas y decisiones con fundamento. Para que disfrutes el camino tanto como el resultado.</p></div><ol class="process-grid"><li class="reveal"><span class="step-number">01<span aria-hidden="true">•</span></span><h3>Escuchamos</h3><p>Conocemos tu negocio, tus retos y tu visión. Definimos juntos el alcance y lo que queremos conseguir.</p><span class="step-outcome">PUNTO DE PARTIDA COMPARTIDO</span></li><li class="reveal"><span class="step-number">02<span aria-hidden="true">•</span></span><h3>Encontramos</h3><p>Investigamos, conectamos ideas y construimos una ruta estratégica que le da dirección al proyecto.</p><span class="step-outcome">ESTRATEGIA CON INTENCIÓN</span></li><li class="reveal"><span class="step-number">03<span aria-hidden="true">•</span></span><h3>Damos forma</h3><p>Convertimos la estrategia en un universo visual y verbal. Presentamos, conversamos y afinamos contigo.</p><span class="step-outcome">UNA IDENTIDAD QUE SE SIENTE TUYA</span></li><li class="reveal"><span class="step-number">04<span aria-hidden="true">•</span></span><h3>Despertamos</h3><p>Preparamos las aplicaciones y herramientas para que tu marca salga al mundo con claridad y consistencia.</p><span class="step-outcome">TODO LISTO PARA TU SIGUIENTE ETAPA</span></li></ol></section>
-    <section class="faq section-shell" aria-labelledby="faq-title"><div class="faq-heading reveal"><span class="eyebrow">ANTES DE EMPEZAR</span><h2 id="faq-title">Hablemos<br><em>con claridad.</em></h2><a class="text-link" href="https://wa.me/529911001213" target="_blank" rel="noopener noreferrer">Resolvamos tus dudas <span class="link-line" aria-hidden="true"></span></a></div><div class="faq-list reveal"><details><summary>¿En qué etapa debe estar mi marca?<span class="toggle-icon" aria-hidden="true"></span></summary><p>Podemos acompañarte desde una idea inicial, en el lanzamiento de un negocio o cuando una marca necesita evolucionar. La primera conversación nos ayuda a identificar qué necesitas y por dónde conviene empezar.</p></details><details><summary>¿Puedo contratar un servicio específico?<span class="toggle-icon" aria-hidden="true"></span></summary><p>Sí. Podemos trabajar en una necesidad puntual o construir un proyecto integral. Definimos los entregables y el alcance antes de comenzar para que sepas qué incluye cada etapa.</p></details><details><summary>¿Cómo se define la inversión y el tiempo?<span class="toggle-icon" aria-hidden="true"></span></summary><p>Cada proyecto tiene una propuesta a su medida. Con base en tus objetivos, los entregables y el calendario, preparamos un presupuesto y una ruta de trabajo que revisamos contigo antes de iniciar.</p></details><details><summary>¿Podemos trabajar si estoy en otra ciudad?<span class="toggle-icon" aria-hidden="true"></span></summary><p>Claro. Nuestro proceso permite colaborar a distancia mediante reuniones, presentaciones y revisiones en línea. Organizamos los puntos de contacto para que el proyecto avance de forma cercana y ordenada.</p></details></div></section>
-    <section class="contact" id="contacto" aria-labelledby="contact-title"><div class="section-shell"><div class="contact-top"><span class="eyebrow">TU SIGUIENTE CAPÍTULO</span><span>MÉRIDA, YUCATÁN · MÉXICO</span></div><div class="contact-grid"><div class="contact-copy reveal"><h2 id="contact-title">Algo grande<br>puede empezar<br>con <em>un hola.</em></h2><p>Cuéntanos dónde estás y a dónde quieres llegar. Le daremos dirección a tu siguiente idea.</p><a class="contact-direct" href="https://wa.me/529911001213?text=Hola%20Wake%20Up%2C%20me%20gustar%C3%ADa%20hablar%20sobre%20mi%20marca." target="_blank" rel="noopener noreferrer"><span>CONVERSEMOS POR WHATSAPP</span>991 100 1213 <span class="contact-plus" aria-hidden="true">+</span></a><a class="contact-email" href="mailto:hola@wakeupagency.mx">hola@wakeupagency.mx</a></div><form id="project-form" class="project-form reveal"><h3>Cuéntanos sobre tu proyecto.</h3><p class="form-intro">Lo esencial para empezar una buena conversación.</p><fieldset><legend>¿Qué quieres despertar?</legend><div class="service-choices"><label><input type="radio" name="servicio" value="Mi marca" checked><span>Mi marca</span></label><label><input type="radio" name="servicio" value="Una campaña"><span>Una campaña</span></label><label><input type="radio" name="servicio" value="Mi presencia digital"><span>Mi presencia digital</span></label><label><input type="radio" name="servicio" value="Quiero orientación"><span>Quiero orientación</span></label></div></fieldset><div class="form-row"><label>Tu nombre <span aria-hidden="true">*</span><input name="nombre" autocomplete="name" required maxlength="100" placeholder="¿Cómo te llamas?"></label><label>Tu marca o negocio<input name="marca" autocomplete="organization" maxlength="120" placeholder="Nombre de tu marca"></label></div><label>Tu correo <span aria-hidden="true">*</span><input name="correo" type="email" autocomplete="email" required maxlength="180" placeholder="Para seguir en contacto"></label><label>¿Qué tienes en mente? <span aria-hidden="true">*</span><textarea name="mensaje" rows="3" required minlength="10" maxlength="2500" placeholder="Tu idea, tu reto o ese próximo gran paso."></textarea></label><label class="consent"><input type="checkbox" name="consentimiento" required><span>Acepto compartir estos datos para conversar sobre mi proyecto. <button type="button" class="inline-button" data-open-privacy>Sobre tus datos</button></span></label><button class="button button-blue form-submit" type="submit">Continuar en WhatsApp <span class="button-dot" aria-hidden="true"></span></button><p class="form-note">Se abrirá WhatsApp con tu solicitud. Tú confirmas el envío.</p><div id="form-status" class="form-status" role="status" aria-live="polite" hidden><p>Tu solicitud está lista en WhatsApp. Confirma el envío para que podamos conversar.</p><a id="whatsapp-retry" target="_blank" rel="noopener noreferrer">Abrir mi solicitud</a></div></form></div></div></section>
-  </main>
-  <footer class="site-footer"><div class="section-shell"><div class="footer-main"><a class="wordmark" href="#inicio" aria-label="Wake Up Agency, volver al inicio"><img class="original-logo" src="./images/wake-up.jpeg" alt="Wake Up Agency" width="128" height="80"></a><nav aria-label="Navegación del pie de página"><a href="#proyectos">Universos de marca</a><a href="#servicios">Servicios</a><a href="#proceso">Nuestro proceso</a><a href="#contacto">Contacto</a></nav><a class="back-top" href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><span>© <span id="year">2026</span> WAKE UP AGENCY</span><span>ESTRATEGIA CON SENSIBILIDAD. CREATIVIDAD CON DIRECCIÓN.</span><button type="button" data-open-privacy>Sobre tus datos</button></div></div></footer>
-  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><button type="button" class="dialog-close" aria-label="Cerrar proyecto">Cerrar <span aria-hidden="true">×</span></button><div class="dialog-content"><img id="dialog-image" src="./images/esencia-direction.webp" alt="" width="1536" height="1024"><div class="dialog-copy"><span class="eyebrow" id="dialog-category"></span><h2 id="dialog-title"></h2><p class="dialog-lead" id="dialog-lead"></p><div class="dialog-columns"><div><h3>La idea</h3><p id="dialog-idea"></p></div><div><h3>El universo</h3><p id="dialog-universe"></p></div></div><p class="concept-note">Exploración de dirección creativa desarrollada para mostrar una visión de marca.</p><a class="button button-dark" href="#contacto" id="dialog-cta">Demos forma a tu marca <span class="button-dot" aria-hidden="true"></span></a></div></div></dialog>
-  <dialog class="privacy-dialog" id="privacy-dialog" aria-labelledby="privacy-title"><button type="button" class="dialog-close" aria-label="Cerrar información">Cerrar <span aria-hidden="true">×</span></button><div class="privacy-content"><span class="eyebrow">UNA CONVERSACIÓN CON CONFIANZA</span><h2 id="privacy-title">Sobre tus datos.</h2><p>Este sitio no guarda los datos de tu formulario en un servidor ni utiliza herramientas de publicidad o seguimiento.</p><p>Al continuar, se abre WhatsApp con el nombre, marca, correo y mensaje que escribiste. La solicitud se comparte con Wake Up Agency únicamente cuando confirmas el envío en WhatsApp. Ese servicio aplica sus propias condiciones de uso y privacidad.</p><p>Usaremos lo que nos compartas para conversar sobre tu proyecto. Si prefieres no utilizar el formulario, puedes escribir directamente al <a href="https://wa.me/529911001213" target="_blank" rel="noopener noreferrer">991 100 1213</a>.</p></div></dialog>
-  <div class="reading-progress" aria-hidden="true"></div>
-</body>
+    </footer>
+    <script type="module">
+      const t = document.querySelector(".menu-toggle"),
+        n = document.querySelector("#nav");
+      t?.addEventListener("click", () => {
+        const e = t.getAttribute("aria-expanded") === "true";
+        (t.setAttribute("aria-expanded", String(!e)),
+          t.setAttribute("aria-label", e ? "Abrir menú" : "Cerrar menú"),
+          n?.classList.toggle("open", !e));
+      });
+      n?.querySelectorAll("a").forEach((e) =>
+        e.addEventListener("click", () => {
+          (n.classList.remove("open"),
+            t?.setAttribute("aria-expanded", "false"),
+            t?.setAttribute("aria-label", "Abrir menú"));
+        }),
+      );
+      document
+        .querySelector("#contact-form")
+        ?.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const r = document.querySelector("#form-status");
+          r &&
+            (r.textContent =
+              "El envío todavía no está disponible. El formulario necesita conectarse a un servicio de recepción.");
+        });
+      const a = document.querySelectorAll("main section[id]"),
+        c = document.querySelectorAll("#nav a"),
+        s = new IntersectionObserver(
+          (e) => {
+            e.forEach((r) => {
+              r.isIntersecting &&
+                c.forEach((o) =>
+                  o.classList.toggle(
+                    "active",
+                    o.getAttribute("href") === `#${r.target.id}`,
+                  ),
+                );
+            });
+          },
+          { rootMargin: "-30% 0px -60% 0px" },
+        );
+      a.forEach((e) => s.observe(e));
+    </script>
+  </body>
 </html>
